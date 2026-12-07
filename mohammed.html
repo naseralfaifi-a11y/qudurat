@@ -403,7 +403,7 @@ details.rev .opt{font-size:17.5px;min-height:44px;padding:7px 10px}
 <link rel="manifest" href="mohammed.webmanifest">
 <style>#app{padding-bottom:56px}.r-body{padding-bottom:72px}#modal{padding-bottom:12px}
 .homebar{display:flex;width:max-content;align-items:center;min-height:40px;margin-top:6px;font-size:14px;color:var(--form);text-decoration:none}</style>
-<script>window.QSYNC={url:"https://script.google.com/macros/s/AKfycbxx1SHI2Dx6gZVYUbSBbpQzlRpbU0ADC9Am5d6vgbhqS7uc89eMy71vFopuDao9P3lwlw/exec",kid:"mohammed"};</script>
+<script>window.QSYNC={url:"https://script.google.com/macros/s/AKfycbxx1SHI2Dx6gZVYUbSBbpQzlRpbU0ADC9Am5d6vgbhqS7uc89eMy71vFopuDao9P3lwlw/exec",kid:"mohammed"};window.QLESSONS=[{"t": "كيمياء: التوزيع الإلكتروني والصيغ والتسمية", "d": "الكتاب ص ١١٤ إلى ١١٧", "u": "dars-kimya-1.html"}];</script>
 <script>
 /* من فتح الصفحة من صفحة الدخول (جهاز الوالدين) يرى رابط الرجوع إليها. جوال الابن لا يزور صفحة الدخول فلا يظهر عنده. */
 document.addEventListener('DOMContentLoaded',function(){
@@ -1813,6 +1813,8 @@ function vToday(){
   if(!S.voc.length&&!Object.keys(S.act).length&&!Object.keys(S.done).length)h+=restoreCard();
   h+=liveCard();
   if(d)h+=dayCard(d,t);
+  if(HOSTED&&window.QLESSONS&&window.QLESSONS.length)h+='<section class="sheet"><div class="eyebrow"><span><b>دروس المدرسة</b></span><span>شرح وتمارين</span></div>'
+    +'<div>'+window.QLESSONS.map(x=>'<div class="testrow"><div class="nm"><b>'+esc(x.t)+'</b><span>'+esc(x.d||'')+'</span></div><a class="btn sm" href="'+esc(x.u)+'">افتح</a></div>').join('')+'</div></section>';
   h+=habitCard(S,true);
   h+=shareCard();
   const tip=TIPS[((diff('2026-01-01',t)%TIPS.length)+TIPS.length)%TIPS.length];

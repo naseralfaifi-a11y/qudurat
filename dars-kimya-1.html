@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>كيمياء: التوزيع الإلكتروني والصيغ والتسمية</title>
+<link rel="icon" type="image/png" href="icon-mohammed.png">
+<style>
+:root{--paper:#ECEEE9;--sheet:#FBFCFA;--graphite:#21242A;--soft:#59616E;--form:#2646B5;--tint:#E9EDFA;--rule:#C7D0EC;--mark:#F5C52F;--ok:#1E7A4C;--okbg:#E3F3EA;--bad:#B3261E;--badbg:#FBE9E7;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--paper:#0D1015;--sheet:#161A21;--graphite:#ECE8DF;--soft:#9CA4B2;--form:#93A9FF;--tint:#1C2336;--rule:#2C3654;--ok:#6FD3A0;--okbg:#12281D;--bad:#FF9B90;--badbg:#2E1614;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--graphite);font-family:-apple-system,"SF Arabic",system-ui,"Segoe UI",Tahoma,sans-serif;line-height:1.9;font-size:16px;-webkit-text-size-adjust:100%}
+main{max-width:620px;margin:0 auto;padding:14px 14px 80px;display:flex;flex-direction:column;gap:14px}
+a.back{color:var(--form);text-decoration:none;font-size:14px;display:inline-flex;min-height:40px;align-items:center}
+h1{font-size:26px;line-height:1.5;margin:0}
+h2{font-size:21px;margin:0;line-height:1.5}
+h3{font-size:16px;margin:14px 0 4px;color:var(--form)}
+p{margin:6px 0}
+.lead{color:var(--soft);font-size:15px}
+section{background:var(--sheet);border:1px solid var(--rule);border-radius:8px;padding:16px}
+.eyebrow{display:flex;justify-content:space-between;gap:8px;font-size:12.5px;color:var(--form);border-bottom:1px solid var(--rule);padding-bottom:8px;margin-bottom:10px}
+.f{direction:ltr;unicode-bidi:isolate;display:inline-block;font-family:"Times New Roman",Georgia,serif;font-size:1.08em;white-space:nowrap}
+.f sub,.f sup{font-size:.68em;line-height:0}
+table{border-collapse:collapse;width:100%;margin:8px 0;font-size:15px}
+th,td{border:1px solid var(--rule);padding:6px 8px;text-align:center}
+th{background:var(--tint);font-weight:700}
+.ex{background:var(--tint);border-radius:6px;padding:10px 12px;margin:8px 0}
+.ex b{color:var(--form)}
+.steps{margin:4px 0;padding-inline-start:22px}
+.order{direction:ltr;text-align:center;font-family:"Times New Roman",Georgia,serif;font-size:17px;line-height:2.1;background:var(--tint);border-radius:6px;padding:8px}
+.order i{font-style:normal;color:var(--soft);margin:0 3px}
+button{font:inherit;color:inherit;cursor:pointer}
+.btn{min-height:44px;padding:8px 16px;border-radius:6px;border:1.5px solid var(--graphite);background:var(--graphite);color:var(--paper);font-weight:700}
+.btn.ghost{background:transparent;color:var(--graphite)}
+.btn.listen{display:inline-flex;align-items:center;gap:8px;border-color:var(--form);background:transparent;color:var(--form)}
+.btn.listen.on{background:var(--form);color:var(--sheet)}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}
+.quiz{border-top:1.5px dashed var(--rule);margin-top:14px;padding-top:12px}
+.quiz .hd{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:13px;color:var(--soft)}
+.quiz .hd b{font-size:16px;color:var(--graphite)}
+.q{font-size:17px;margin:10px 0 8px;font-weight:600}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{display:flex;align-items:center;gap:10px;width:100%;min-height:50px;text-align:start;padding:8px 12px;border:1.5px solid var(--rule);border-radius:6px;background:var(--sheet)}
+.opt .bub{flex:none;width:26px;height:26px;border-radius:50%;border:1.5px solid var(--form);display:grid;place-items:center;font-size:13px;color:var(--form)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}
+.opt.right .bub{background:var(--ok);border-color:var(--ok);color:var(--sheet)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}
+.opt:disabled{cursor:default;color:inherit;opacity:1}
+.why{background:var(--tint);border-radius:6px;padding:10px 12px;margin-top:10px;font-size:15px}
+.why b{display:block}
+.score{font-size:34px;font-weight:800;text-align:center;margin:8px 0 0}
+.muted{color:var(--soft);font-size:13.5px}
+.toc{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.toc a{font-size:13px;color:var(--form);text-decoration:none;border:1px solid var(--rule);border-radius:999px;padding:4px 12px;background:var(--sheet);min-height:32px;display:inline-flex;align-items:center}
+.toc a.done{background:var(--okbg);border-color:var(--ok);color:var(--ok)}
+</style>
+</head>
+<body>
+<main id="main">
+<a class="back" href="mohammed.html"><span aria-hidden="true" style="margin-inline-end:6px">→</span>صفحة محمد</a>
+<header>
+<h1>التوزيع الإلكتروني، والصيغ الكيميائية، والتسمية</h1>
+<p class="lead">كيمياء · الصفحات ١١٤ إلى ١١٧ من الكتاب. سبع فقرات قصيرة: اقرأ أو استمع، ثم انظر المثال، ثم حل التمرين. لا تنتقل إلى الفقرة التالية حتى تحل تمرين التي قبلها.</p>
+<nav class="toc" id="toc" aria-label="فقرات الدرس"></nav>
+</header>
+<div id="lesson"></div>
+<section id="final">
+<div class="eyebrow"><span><b>اختبار الدرس</b></span><span>١٠ أسئلة من كل الفقرات</span></div>
+<p class="lead">حين تنهي الفقرات السبع، جرّب هذا الاختبار. الأسئلة تتغير في كل مرة.</p>
+<div id="finalbox"><div class="btns"><button class="btn" type="button" data-final>ابدأ الاختبار</button></div></div>
+</section>
+<p class="muted" id="ttsnote">زر «استمع» يقرأ الشرح بصوت الجوال. إن لم تسمع شيئاً فارفع الصوت وتأكد أن الجوال ليس على الوضع الصامت.</p>
+</main>
+<script>
+(function(){
+'use strict';
+/* ---------- أدوات ---------- */
+var AR='٠١٢٣٤٥٦٧٨٩';
+function ar(x){return String(x).replace(/[0-9]/g,function(d){return AR[d];});}
+function ri(a,b){return a+Math.floor(Math.random()*(b-a+1));}
+function pick(a){return a[ri(0,a.length-1)];}
+function shuf(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=ri(0,i),t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function gcd(a,b){while(b){var t=a%b;a=b;b=t;}return a;}
+function F(html){return '<span class="f">'+html+'</span>';}
+var SUP={'0':'⁰','1':'¹','2':'²','3':'³','4':'⁴','5':'⁵','6':'⁶','7':'⁷','8':'⁸','9':'⁹'};
+function opts(ok,wrong){
+  var ds=[];wrong.forEach(function(w){if(w!==ok&&ds.indexOf(w)<0)ds.push(w);});
+  var o=shuf(ds.slice(0,3).concat([ok]));
+  return {o:o,a:o.indexOf(ok)};
+}
+function Q(stem,ok,wrong,why){var p=opts(ok,wrong);return {q:stem,o:p.o,a:p.a,e:why,v:p.o.length===4};}
+
+/* ---------- التوزيع الإلكتروني ---------- */
+var ORDER=[['1s',2],['2s',2],['2p',6],['3s',2],['3p',6],['4s',2],['3d',10],['4p',6]];
+var CAP={s:2,p:6,d:10,f:14};
+function cfgArr(z,noEx){
+  var out=[],left=z;
+  for(var i=0;i<ORDER.length&&left>0;i++){var n=Math.min(left,ORDER[i][1]);out.push([ORDER[i][0],n]);left-=n;}
+  if(!noEx&&(z===24||z===29))out=out.map(function(x){return x[0]==='4s'?['4s',1]:x[0]==='3d'?['3d',x[1]+1]:x;});
+  return out;
+}
+function cfgStr(a){return F(a.map(function(x){return x[0]+'<sup>'+x[1]+'</sup>';}).join(' '));}
+function cfg(z,noEx){return cfgStr(cfgArr(z,noEx));}
+var EL=[[3,'Li','الليثيوم'],[5,'B','البورون'],[6,'C','الكربون'],[7,'N','النيتروجين'],[8,'O','الأكسجين'],[9,'F','الفلور'],[10,'Ne','النيون'],[11,'Na','الصوديوم'],[12,'Mg','المغنيسيوم'],[13,'Al','الألومنيوم'],[14,'Si','السيليكون'],[15,'P','الفوسفور'],[16,'S','الكبريت'],[17,'Cl','الكلور'],[18,'Ar','الأرجون'],[19,'K','البوتاسيوم'],[20,'Ca','الكالسيوم'],[22,'Ti','التيتانيوم'],[24,'Cr','الكروم'],[26,'Fe','الحديد'],[29,'Cu','النحاس'],[30,'Zn','الخارصين']];
+
+/* ---------- الأيونات ---------- */
+/* [الصيغة بلا شحنة, الشحنة, الاسم, عديد الذرات, له أكثر من عدد تأكسد] */
+var CAT=[['Na',1,'الصوديوم'],['K',1,'البوتاسيوم'],['Li',1,'الليثيوم'],['Ag',1,'الفضة'],['NH4',1,'الأمونيوم',1],
+  ['Mg',2,'المغنيسيوم'],['Ca',2,'الكالسيوم'],['Ba',2,'الباريوم'],['Zn',2,'الخارصين'],['Al',3,'الألومنيوم'],
+  ['Fe',2,'الحديد',0,1],['Fe',3,'الحديد',0,1],['Cu',1,'النحاس',0,1],['Cu',2,'النحاس',0,1],['Co',2,'الكوبلت',0,1],['Co',3,'الكوبلت',0,1]];
+var ANI=[['Cl',1,'كلوريد'],['Br',1,'بروميد'],['I',1,'يوديد'],['F',1,'فلوريد'],['O',2,'أكسيد'],['S',2,'كبريتيد'],['N',3,'نيتريد'],
+  ['OH',1,'هيدروكسيد',1],['NO3',1,'نترات',1],['NO2',1,'نيتريت',1],['ClO3',1,'كلورات',1],['HCO3',1,'بيكربونات',1],['MnO4',1,'برمنجنات',1],
+  ['SO4',2,'كبريتات',1],['SO3',2,'كبريتيت',1],['CO3',2,'كربونات',1],['CrO4',2,'كرومات',1],['PO4',3,'فوسفات',1]];
+var POLY=[['NH4','+','الأمونيوم'],['NO2','−','النيتريت'],['NO3','−','النترات'],['OH','−','الهيدروكسيد'],['CN','−','السيانيد'],['MnO4','−','البرمنجنات'],['HCO3','−','البيكربونات'],
+  ['ClO','−','الهيبوكلورايت'],['ClO2','−','الكلورايت'],['ClO3','−','الكلورات'],['ClO4','−','فوق الكلورات'],['CH3COO','−','الأسيتات'],
+  ['CO3','2−','الكربونات'],['SO3','2−','الكبريتيت'],['SO4','2−','الكبريتات'],['CrO4','2−','الكرومات'],['Cr2O7','2−','ثاني الكرومات'],['O2','2−','البيروكسيد'],['PO4','3−','الفوسفات']];
+var ROM=['','I','II','III','IV'];
+function sub(s){return s.replace(/(\d+)/g,'<sub>$1</sub>');}
+function part(sym,n,poly){var b=sub(sym);if(n===1)return b;return (poly?'('+b+')':b)+'<sub>'+n+'</sub>';}
+function formula(c,a,nc,na,noPar){
+  if(nc==null){var g=gcd(c[1],a[1]);nc=a[1]/g;na=c[1]/g;}
+  var np=function(x){return noPar&&!/\d$/.test(x[0]);};
+  return F(part(c[0],nc,c[3]&&!np(c))+part(a[0],na,a[3]&&!np(a)));
+}
+function cname(c,a){return a[2]+' '+c[2]+(c[4]?' '+ROM[c[1]]:'');}
+function ion(sym,ch){return F(sub(sym)+'<sup>'+ch+'</sup>');}
+function sign(n,pos){return (pos?'+':'−')+n;}
+function pair(){for(var k=0;k<60;k++){var c=pick(CAT),a=pick(ANI);if(c[0]==='NH4'&&['O','S','N','OH','MnO4','CrO4'].indexOf(a[0])>=0)continue;return [c,a];}return [CAT[5],ANI[0]];}
+
+/* ---------- مولّدات الأسئلة ---------- */
+var G={};
+G.cap=function(){
+  var v=ri(0,3);
+  if(v===0){var s=pick(['s','p','d','f']);return Q('ما أقصى عدد من الإلكترونات يتسع له المستوى الثانوي '+F(s)+'؟',ar(CAP[s]),['٢','٦','١٠','١٤','٨'],'السعة القصوى: '+F('s')+' إلكترونان، و'+F('p')+' ستة، و'+F('d')+' عشرة، و'+F('f')+' أربعة عشر. كل مستوى يزيد على الذي قبله بأربعة.');}
+  if(v===1){var n=ri(1,4),L=['',F('s'),F('s, p'),F('s, p, d'),F('s, p, d, f')];return Q('ما المستويات الثانوية الموجودة في مستوى الطاقة الرئيس '+ar(n)+'؟',L[n],[L[1],L[2],L[3],L[4]],'عدد المستويات الثانوية يساوي رقم المستوى الرئيس: الأول فيه '+F('s')+' فقط، والثاني '+F('s, p')+'، والثالث '+F('s, p, d')+'، والرابع '+F('s, p, d, f')+'.');}
+  if(v===2){var s2=pick(['p','d','f']),w={p:1,d:2,f:3}[s2];return Q('في أي مستوى رئيس يظهر المستوى الثانوي '+F(s2)+' أول مرة؟',ar(w+1),['١','٢','٣','٤'],F(s2)+' يظهر أول مرة في المستوى الرئيس '+ar(w+1)+'. لذلك لا يوجد '+F('1p')+' ولا '+F('2d')+' ولا '+F('3f')+'.');}
+  var bad=pick(['1p','2d','3f','1d']);return Q('أيّ الآتي ليس مستوى ثانوياً موجوداً؟',F(bad),[F('2p'),F('3d'),F('4f'),F('3p'),F('4s')],'المستوى الرئيس '+ar(bad[0])+' لا يحتوي على '+F(bad[1])+'. تذكّر: الأول '+F('s')+'، الثاني '+F('s, p')+'، الثالث '+F('s, p, d')+'.');
+};
+G.cfg=function(){
+  var v=ri(0,4),e=pick(EL),z=e[0];
+  if(v<=2){
+    var wrong=[cfg(z+1),cfg(z-1)];
+    if(z===24||z===29)wrong.unshift(cfg(z,true));
+    if(z>20){var a=cfgArr(z).filter(function(x){return x[0]!=='4s'&&x[0]!=='3d';});wrong.push(cfgStr(a.concat([['3d',Math.min(10,z-18)]])));}
+    if(z>4&&z<=10)wrong.push(F('1s<sup>2</sup> 2s<sup>'+(z-2)+'</sup>'));
+    if(z>12&&z<=18)wrong.push(F('1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>'+(z-10)+'</sup>'));
+    wrong.push(cfg(z+2));wrong.push(cfg(Math.max(1,z-2)));
+    var why=(z===24?'الكروم استثناء: يأخذ '+F('4s<sup>1</sup> 3d<sup>5</sup>')+' بدل '+F('4s<sup>2</sup> 3d<sup>4</sup>')+'، لأن نصف الامتلاء في '+F('3d')+' أكثر استقراراً.'
+      :z===29?'النحاس استثناء: يأخذ '+F('4s<sup>1</sup> 3d<sup>10</sup>')+' بدل '+F('4s<sup>2</sup> 3d<sup>9</sup>')+'، لأن امتلاء '+F('3d')+' أكثر استقراراً.'
+      :'وزّع '+ar(z)+' إلكتروناً بالترتيب: '+F('1s 2s 2p 3s 3p 4s 3d')+'، واملأ كل مستوى إلى سعته قبل الانتقال. ثم تحقق: مجموع الأسس يساوي '+ar(z)+'.');
+    return Q('ما التوزيع الإلكتروني لذرة '+e[2]+' '+F(e[1])+'، وعددها الذري '+ar(z)+'؟',cfg(z),wrong,why);
+  }
+  if(v===3){
+    var others=shuf(EL.filter(function(x){return x[0]!==z;})).slice(0,5).map(function(x){return x[2]+' '+F(x[1]);});
+    return Q('أي عنصر توزيعه الإلكتروني '+cfg(z)+'؟',e[2]+' '+F(e[1]),others,'اجمع الأسس: المجموع '+ar(z)+'، وهو العدد الذري لعنصر '+e[2]+'.');
+  }
+  var i=ri(1,6),nx=ORDER[i+1]?ORDER[i+1][0]:'4p';
+  return Q('أي مستوى ثانوي يبدأ ملؤه بعد امتلاء '+F(ORDER[i][0])+'؟',F(ORDER[i+1][0]),ORDER.map(function(x){return F(x[0]);}).concat([F('3f'),F('4d')]),'ترتيب الملء: '+F('1s 2s 2p 3s 3p 4s 3d 4p')+'. انتبه: '+F('4s')+' يُملأ قبل '+F('3d')+' لأن طاقته أقل.');
+};
+var OXG=[['Na',1,1,true],['K',1,1,true],['Li',1,1,true],['Mg',2,2,true],['Ca',2,2,true],['Ba',2,2,true],['N',15,3,false],['P',15,3,false],['O',16,2,false],['S',16,2,false],['F',17,1,false],['Cl',17,1,false],['Br',17,1,false],['I',17,1,false]];
+G.ox=function(){
+  var v=ri(0,2),x=pick(OXG),all=['+١','+٢','+٣','−١','−٢','−٣'],ok=ar(sign(x[2],x[3]));
+  if(v===0)return Q('ما عدد تأكسد '+F(x[0])+' وهو من المجموعة '+ar(x[1])+'؟',ok,all,'المجموعة ١ عدد تأكسدها +١، والمجموعة ٢ +٢، والمجموعة ١٥ −٣، والمجموعة ١٦ −٢، والمجموعة ١٧ −١. الفلزات تفقد إلكترونات فتكون موجبة، واللافلزات تكتسب فتكون سالبة.');
+  if(v===1){var gs=[[1,'+١'],[2,'+٢'],[15,'−٣'],[16,'−٢'],[17,'−١']],g=pick(gs);return Q('ما عدد التأكسد الشائع لعناصر المجموعة '+ar(g[0])+'؟',g[1],all,g[0]<3?'عناصر المجموعة '+ar(g[0])+' فلزات تفقد '+(g[0]===1?'إلكتروناً واحداً':'إلكترونين')+'، فعدد تأكسدها '+g[1]+'.':'عناصر المجموعة '+ar(g[0])+' لافلزات ينقصها '+ar(18-g[0])+' لتكمل ثمانية إلكترونات، فتكتسبها ويصير عدد تأكسدها '+g[1]+'.');}
+  var c=pick(CAT.filter(function(y){return y[4];}));
+  return Q('ما عدد تأكسد '+c[2]+' في الأيون '+ion(c[0],(c[1]>1?c[1]:'')+'+')+'؟','+'+ar(c[1]),all,'عدد التأكسد في الأيون هو شحنته نفسها. والفلزات الانتقالية مثل '+c[2]+' لها أكثر من عدد تأكسد، فنعرفه من الشحنة المكتوبة.');
+};
+G.formula=function(){
+  var p=pair(),c=p[0],a=p[1],g=gcd(c[1],a[1]),nc=a[1]/g,na=c[1]/g,ok=formula(c,a);
+  var wrong=[formula(c,a,na,nc),formula(c,a,1,1),formula(c,a,a[1],c[1]),formula(c,a,nc,na,true),formula(c,a,nc+1,na),formula(c,a,nc,na+1),formula(c,a,c[1],a[1],true),formula(c,a,nc+2,na),formula(c,a,nc,na+2)];
+  var why='الأيون الموجب '+ion(c[0],(c[1]>1?c[1]:'')+'+')+' والسالب '+ion(a[0],(a[1]>1?a[1]:'')+'−')+'. بدّل العددين: عدد تأكسد السالب ('+ar(a[1])+') يُكتب أسفل الموجب، وعدد تأكسد الموجب ('+ar(c[1])+') أسفل السالب'
+    +(g>1?'، ثم اختصر بالقسمة على '+ar(g):'')+'. الصيغة '+ok+'.'+((c[3]&&nc>1)||(a[3]&&na>1)?' الأيون العديد الذرات يوضع بين قوسين حين يتكرر.':'')+' تحقق: الشحنات الموجبة '+ar(nc*c[1])+' والسالبة '+ar(na*a[1])+'، فالمركب متعادل.';
+  return Q('ما الصيغة الكيميائية لمركب «'+cname(c,a)+'»؟',ok,wrong,why);
+};
+G.poly=function(){
+  var x=pick(POLY),v=ri(0,1),same=POLY.filter(function(y){return y!==x;});
+  if(v===0)return Q('ما صيغة أيون '+x[2]+'؟',ion(x[0],x[1]),shuf(same).map(function(y){return ion(y[0],y[1]);}).concat([ion(x[0],x[1]==='−'?'2−':'−')]),'أيون '+x[2]+' صيغته '+ion(x[0],x[1])+'. هذه الأيونات تُحفظ: مجموعة ذرات مرتبطة تتصرف كأنها أيون واحد بشحنة واحدة.');
+  return Q('ما اسم الأيون '+ion(x[0],x[1])+'؟',x[2],shuf(same).map(function(y){return y[2];}),'الأيون '+ion(x[0],x[1])+' اسمه '+x[2]+'. انتبه للفرق بين المتشابهات: النترات '+ion('NO3','−')+' والنيتريت '+ion('NO2','−')+'، والكبريتات '+ion('SO4','2−')+' والكبريتيت '+ion('SO3','2−')+'.');
+};
+G.name=function(){
+  var p=pair(),c=p[0],a=p[1],ok=cname(c,a),wrong=[];
+  if(c[4])CAT.forEach(function(y){if(y[4]&&y[0]===c[0]&&y[1]!==c[1])wrong.push(cname(y,a));});
+  var sim={'كلوريد':['كلورات'],'كلورات':['كلوريد'],'كبريتيد':['كبريتات','كبريتيت'],'كبريتات':['كبريتيت','كبريتيد'],'كبريتيت':['كبريتات','كبريتيد'],'نترات':['نيتريت','نيتريد'],'نيتريت':['نترات','نيتريد'],'نيتريد':['نترات','نيتريت'],'أكسيد':['هيدروكسيد'],'هيدروكسيد':['أكسيد']}[a[2]]||[];
+  sim.forEach(function(s){wrong.push(s+' '+c[2]+(c[4]?' '+ROM[c[1]]:''));});
+  wrong.push(c[2].replace(/^ال/,'')+' ال'+a[2]);
+  shuf(ANI.filter(function(y){return y!==a;})).slice(0,3).forEach(function(y){wrong.push(cname(c,y));});
+  var why='الأيون السالب '+ion(a[0],(a[1]>1?a[1]:'')+'−')+' اسمه «'+a[2]+'» ويُذكر أولاً، ثم الموجب «'+c[2]+'».'
+    +(c[4]?' ولأن '+c[2]+' له أكثر من عدد تأكسد نكتب عدده بالأرقام اللاتينية: هنا '+F(ROM[c[1]])+'، ونعرفه من أن الشحنات السالبة في الصيغة يجب أن تعادلها الموجبة.':'');
+  return Q('ما اسم المركب '+formula(c,a)+'؟',ok,wrong,why);
+};
+var SYM=[
+  ['ماذا يعني الرمز '+F('(aq)')+' بجانب صيغة مادة في المعادلة؟','المادة مذابة في الماء (محلول مائي)',['المادة في الحالة الغازية','المادة في الحالة السائلة','المادة في الحالة الصلبة'],F('(aq)')+' محلول مائي، و'+F('(s)')+' صلب، و'+F('(l)')+' سائل، و'+F('(g)')+' غاز.'],
+  ['ماذا يعني الرمز '+F('(s)')+'؟','المادة في الحالة الصلبة',['المادة في الحالة السائلة','المادة مذابة في الماء','المادة في الحالة الغازية'],F('(s)')+' من كلمة solid أي صلب. والسائل '+F('(l)')+'، والغاز '+F('(g)')+'، والمحلول المائي '+F('(aq)')+'.'],
+  ['ماذا يعني الرمز '+F('(l)')+'؟','المادة في الحالة السائلة',['المادة في الحالة الصلبة','المادة مذابة في الماء','المادة في الحالة الغازية'],F('(l)')+' من كلمة liquid أي سائل. لا تخلطه بالمحلول المائي '+F('(aq)')+': الماء السائل نفسه '+F('(l)')+'، والملح المذاب فيه '+F('(aq)')+'.'],
+  ['ماذا يعني الرمز '+F('(g)')+'؟','المادة في الحالة الغازية',['المادة في الحالة الصلبة','المادة مذابة في الماء','المادة في الحالة السائلة'],F('(g)')+' من كلمة gas أي غاز.'],
+  ['في المعادلة الكيميائية، ماذا يفعل السهم '+F('→')+'؟','يفصل المتفاعلات عن النواتج ويبيّن اتجاه التفاعل',['يفصل بين مادتين متفاعلتين','يدل على أن المادة غاز','يدل على أن التفاعل لا يحدث'],'السهم يفصل المتفاعلات عن النواتج ويتجه نحو النواتج. أما إشارة + فتفصل بين مادتين في الطرف نفسه.'],
+  ['ماذا يعني السهمان المتعاكسان '+F('⇌')+'؟','التفاعل يحدث في الاتجاهين: الأمامي والعكسي',['التفاعل سريع جداً','المواد كلها غازات','التفاعل لا ينتج شيئاً'],'السهمان المتعاكسان يدلان على تفاعل ينعكس: النواتج تعود فتكوّن المتفاعلات.'],
+  ['ما المتفاعلات؟','المواد الموجودة عند بداية التفاعل',['المواد المتكوّنة خلال التفاعل','الرموز التي تبيّن الحالة الفيزيائية','الأعداد المكتوبة أسفل الرموز'],'المتفاعلات مواد البداية، والنواتج ما يتكوّن. في كتابة المعادلة بالرموز يتجه السهم من المتفاعلات إلى النواتج.'],
+  ['ما النواتج؟','المواد المتكوّنة خلال التفاعل',['المواد الموجودة عند بداية التفاعل','المواد التي لا تتفاعل','الرموز التي فوق السهم'],'النواتج هي ما يتكوّن من التفاعل، ويشير إليها رأس السهم.'],
+  ['في المعادلة '+F('2Na(s) + Cl<sub>2</sub>(g) → 2NaCl(s)')+'، ما حالة الكلور؟','غاز',['صلب','سائل','محلول مائي'],'بجانب '+F('Cl<sub>2</sub>')+' الرمز '+F('(g)')+'، أي غاز. والصوديوم وكلوريد الصوديوم '+F('(s)')+' أي صلبان.'],
+  ['في المعادلة '+F('2Na(s) + Cl<sub>2</sub>(g) → 2NaCl(s)')+'، ما الناتج؟',F('NaCl'),[F('Na'),F('Cl<sub>2</sub>'),F('Na')+' و'+F('Cl<sub>2</sub>')],'ما يشير إليه رأس السهم هو الناتج: '+F('NaCl')+'. والمتفاعلان '+F('Na')+' و'+F('Cl<sub>2</sub>')+'.']
+];
+G.sym=function(){var s=pick(SYM);return Q(s[0],s[1],s[2],s[3]);};
+function make(kind,n){
+  var out=[],seen={},g=0;
+  while(out.length<n&&g<n*30){g++;var k=kind==='mix'?pick(['cap','cfg','cfg','ox','formula','formula','poly','name','name','sym']):kind,q=G[k]();
+    if(q.v&&!seen[q.q]){seen[q.q]=1;out.push(q);}}
+  return out;
+}
+
+/* ---------- محتوى الدرس ---------- */
+var S=[
+{id:'cap',t:'مستويات الطاقة الثانوية وسعتها',
+ h:'<p>الإلكترونات تدور حول النواة في <b>مستويات طاقة رئيسة</b> مرقّمة ١، ٢، ٣، ٤. وكل مستوى رئيس مقسوم إلى <b>مستويات ثانوية</b> لها أربعة أحرف: '+F('s')+' و'+F('p')+' و'+F('d')+' و'+F('f')+'.</p>'
+  +'<p>تخيّل عمارة: المستوى الرئيس هو الطابق، والمستوى الثانوي هو الغرفة، ولكل غرفة عدد محدد من الأسرّة.</p>'
+  +'<table><tr><th>المستوى الثانوي</th><td>'+F('s')+'</td><td>'+F('p')+'</td><td>'+F('d')+'</td><td>'+F('f')+'</td></tr><tr><th>أقصى عدد إلكترونات</th><td>٢</td><td>٦</td><td>١٠</td><td>١٤</td></tr></table>'
+  +'<p>لاحظ النمط: كل واحد يزيد على الذي قبله بأربعة.</p>'
+  +'<table><tr><th>المستوى الرئيس</th><td>١</td><td>٢</td><td>٣</td><td>٤</td></tr><tr><th>ما فيه</th><td>'+F('s')+'</td><td>'+F('s, p')+'</td><td>'+F('s, p, d')+'</td><td>'+F('s, p, d, f')+'</td></tr></table>'
+  +'<p>أي أن عدد المستويات الثانوية يساوي رقم الطابق. ولهذا لا يوجد شيء اسمه '+F('1p')+' أو '+F('2d')+'.</p>',
+ s:'نبدأ من الأساس. الإلكترونات تدور حول النواة في مستويات طاقة رئيسة، نرقّمها واحد، اثنان، ثلاثة، أربعة. وكل مستوى رئيس مقسوم إلى مستويات ثانوية، لها أربعة أحرف: إس، وبي، ودي، وإف. تخيّل عمارة. المستوى الرئيس هو الطابق، والمستوى الثانوي هو الغرفة. ولكل غرفة عدد محدد من الأسرّة. غرفة إس تتسع لإلكترونين فقط. غرفة بي تتسع لستة. غرفة دي تتسع لعشرة. وغرفة إف تتسع لأربعة عشر. لاحظ النمط: اثنان، ستة، عشرة، أربعة عشر. كل واحدة تزيد على التي قبلها بأربعة. والآن، أي الغرف في أي طابق؟ الطابق الأول فيه غرفة إس فقط. الطابق الثاني فيه إس وبي. الثالث فيه إس وبي ودي. والرابع فيه الأربعة كلها. يعني عدد الغرف يساوي رقم الطابق. لهذا لا يوجد شيء اسمه واحد بي، ولا اثنان دي.'},
+{id:'cfg',t:'ترتيب الملء وكتابة التوزيع الإلكتروني',
+ h:'<p>التوزيع الإلكتروني هو أن نكتب أين تسكن إلكترونات الذرة. القاعدة: الإلكترونات تملأ <b>الأقل طاقة أولاً</b>، بهذا الترتيب:</p>'
+  +'<div class="order">1s<i>→</i>2s<i>→</i>2p<i>→</i>3s<i>→</i>3p<i>→</i>4s<i>→</i>3d<i>→</i>4p</div>'
+  +'<p>المفاجأة الوحيدة: '+F('4s')+' يُملأ <b>قبل</b> '+F('3d')+'، لأن طاقته أقل منه.</p>'
+  +'<h3>الطريقة</h3><ol class="steps"><li>اعرف العدد الذري، فهو عدد الإلكترونات.</li><li>املأ المستويات بالترتيب، كل واحد إلى سعته، حتى تنتهي الإلكترونات.</li><li>تحقق: مجموع الأسس يساوي العدد الذري.</li></ol>'
+  +'<div class="ex"><b>مثال: الكلور '+F('Cl')+'، عدده الذري ١٧</b><br>'+F('1s')+' يأخذ ٢، بقي ١٥. '+F('2s')+' يأخذ ٢، بقي ١٣. '+F('2p')+' يأخذ ٦، بقي ٧. '+F('3s')+' يأخذ ٢، بقي ٥. '+F('3p')+' يأخذ الخمسة الباقية.<br>'+cfg(17)+'<br>التحقق: ٢ + ٢ + ٦ + ٢ + ٥ = ١٧.</div>'
+  +'<div class="ex"><b>مثال: الحديد '+F('Fe')+'، عدده الذري ٢٦</b><br>بعد '+F('3p')+' يكون قد سكن ١٨ إلكتروناً وبقي ٨. '+F('4s')+' يأخذ ٢، ثم '+F('3d')+' يأخذ الستة الباقية.<br>'+cfg(26)+'</div>'
+  +'<h3>استثناءان يُحفظان</h3><p>الكروم والنحاس لا يتبعان القاعدة تماماً. ينتقل إلكترون من '+F('4s')+' إلى '+F('3d')+'، لأن '+F('3d')+' يكون أكثر استقراراً حين يمتلئ نصفه (٥) أو يمتلئ كله (١٠).</p>'
+  +'<table><tr><th>العنصر</th><th>المتوقع (خطأ)</th><th>الصحيح</th></tr><tr><td>الكروم '+F('Cr')+' ٢٤</td><td>'+F('4s<sup>2</sup> 3d<sup>4</sup>')+'</td><td>'+F('4s<sup>1</sup> 3d<sup>5</sup>')+'</td></tr><tr><td>النحاس '+F('Cu')+' ٢٩</td><td>'+F('4s<sup>2</sup> 3d<sup>9</sup>')+'</td><td>'+F('4s<sup>1</sup> 3d<sup>10</sup>')+'</td></tr></table>',
+ s:'التوزيع الإلكتروني معناه أن نكتب أين تسكن إلكترونات الذرة. والقاعدة بسيطة: الإلكترونات تملأ الأقل طاقة أولاً. والترتيب هو: واحد إس، ثم اثنان إس، ثم اثنان بي، ثم ثلاثة إس، ثم ثلاثة بي، ثم أربعة إس، ثم ثلاثة دي، ثم أربعة بي. المفاجأة الوحيدة هنا أن أربعة إس يُملأ قبل ثلاثة دي، لأن طاقته أقل منه. والطريقة ثلاث خطوات. أولاً: اعرف العدد الذري، فهو عدد الإلكترونات. ثانياً: املأ المستويات بالترتيب، كل واحد إلى سعته، حتى تنتهي الإلكترونات. ثالثاً: تحقق أن مجموع الأسس يساوي العدد الذري. نأخذ مثالاً: الكلور، عدده الذري سبعة عشر. واحد إس يأخذ اثنين، فيبقى خمسة عشر. اثنان إس يأخذ اثنين، فيبقى ثلاثة عشر. اثنان بي يأخذ ستة، فيبقى سبعة. ثلاثة إس يأخذ اثنين، فيبقى خمسة. وثلاثة بي يأخذ الخمسة الباقية. انتهينا. وبقي استثناءان تحفظهما: الكروم والنحاس. في الكروم نتوقع أربعة إس اثنان، ثلاثة دي أربعة. لكن الصحيح أربعة إس واحد، ثلاثة دي خمسة. وفي النحاس نتوقع أربعة إس اثنان، ثلاثة دي تسعة. لكن الصحيح أربعة إس واحد، ثلاثة دي عشرة. السبب أن ثلاثة دي يكون أكثر استقراراً حين يمتلئ نصفه، أي خمسة، أو يمتلئ كله، أي عشرة. فينتقل إليه إلكترون واحد من أربعة إس.'},
+{id:'ox',t:'عدد التأكسد',
+ h:'<p><b>عدد التأكسد</b> هو عدد الإلكترونات التي تفقدها الذرة أو تكتسبها أو تشارك بها في أثناء التفاعل. ونحتاج إليه لكتابة الصيغ.</p>'
+  +'<p>الفلزات <b>تفقد</b> إلكترونات فيكون عددها <b>موجباً</b>. واللافلزات <b>تكتسب</b> فيكون عددها <b>سالباً</b>.</p>'
+  +'<table><tr><th>المجموعة</th><th>من عناصرها</th><th>عدد التأكسد</th></tr><tr><td>١</td><td>'+F('H, Li, Na, K')+'</td><td>+١</td></tr><tr><td>٢</td><td>'+F('Be, Mg, Ca, Ba')+'</td><td>+٢</td></tr><tr><td>١٥</td><td>'+F('N, P')+'</td><td>−٣</td></tr><tr><td>١٦</td><td>'+F('O, S')+'</td><td>−٢</td></tr><tr><td>١٧</td><td>'+F('F, Cl, Br, I')+'</td><td>−١</td></tr></table>'
+  +'<p>طريقة للتذكر: في المجموعات ١٥ و١٦ و١٧ اسأل «كم ينقص العنصر ليكمل ١٨؟». المجموعة ١٧ ينقصها ١، فعددها −١. والمجموعة ١٦ ينقصها ٢، فعددها −٢.</p>'
+  +'<p>أما <b>الفلزات الانتقالية</b> فلها أكثر من عدد تأكسد، ونعرفه من شحنة الأيون: الحديد '+ion('Fe','2+')+' أو '+ion('Fe','3+')+'، والنحاس '+ion('Cu','+')+' أو '+ion('Cu','2+')+'.</p>',
+ s:'عدد التأكسد هو عدد الإلكترونات التي تفقدها الذرة، أو تكتسبها، أو تشارك بها في أثناء التفاعل. ونحتاج إليه لنكتب الصيغ الكيميائية. والقاعدة: الفلزات تفقد إلكترونات، فيكون عددها موجباً. واللافلزات تكتسب إلكترونات، فيكون عددها سالباً. احفظ خمس مجموعات. المجموعة الأولى، مثل الصوديوم والبوتاسيوم، عدد تأكسدها موجب واحد. المجموعة الثانية، مثل المغنيسيوم والكالسيوم، موجب اثنين. المجموعة الخامسة عشرة، مثل النيتروجين، سالب ثلاثة. المجموعة السادسة عشرة، مثل الأكسجين والكبريت، سالب اثنين. والمجموعة السابعة عشرة، مثل الكلور والفلور، سالب واحد. وهذه طريقة للتذكر: في المجموعات الثلاث الأخيرة اسأل نفسك، كم ينقص العنصر ليكمل ثمانية عشر؟ السابعة عشرة ينقصها واحد، فعددها سالب واحد. السادسة عشرة ينقصها اثنان، فعددها سالب اثنين. أما الفلزات الانتقالية، مثل الحديد والنحاس، فلها أكثر من عدد تأكسد. الحديد قد يكون موجب اثنين أو موجب ثلاثة. ونعرف أيهما من شحنة الأيون المكتوبة.'},
+{id:'formula',t:'كتابة الصيغة الكيميائية',
+ h:'<p>المركب الأيوني <b>متعادل</b>: مجموع شحناته الموجبة يساوي مجموع السالبة. وطريقة الكتاب تضمن ذلك بثلاث خطوات:</p>'
+  +'<ol class="steps"><li>اكتب رمز الأيون الموجب عن <b>اليسار</b> والسالب عن <b>اليمين</b>.</li><li>اكتب عدد تأكسد كل واحد أسفله، بلا إشارة.</li><li><b>بدّل</b> العددين: عدد كل أيون يصير أسفل الآخر. وإن وُجد عامل مشترك فاختصر. والعدد ١ لا يُكتب.</li></ol>'
+  +'<div class="ex"><b>مثال ١: كلوريد المغنيسيوم</b><br>المغنيسيوم '+F('Mg')+' عدده ٢، والكلوريد '+F('Cl')+' عدده ١. بعد التبديل: ١ أسفل '+F('Mg')+' و٢ أسفل '+F('Cl')+'.<br>الصيغة: '+F('MgCl<sub>2</sub>')+'<br>التحقق: +٢ من المغنيسيوم، و−١ مرتين من الكلور. المجموع صفر.</div>'
+  +'<div class="ex"><b>مثال ٢: هيدروكسيد الألومنيوم</b><br>الألومنيوم '+F('Al')+' عدده ٣، والهيدروكسيد '+F('OH')+' عدده ١. بعد التبديل: ٣ أسفل '+F('OH')+'.<br>الهيدروكسيد مجموعة ذرات، فحين يتكرر نضعه <b>بين قوسين</b>: '+F('Al(OH)<sub>3</sub>')+'<br>لو كتبنا '+F('AlOH<sub>3</sub>')+' لصار المعنى ثلاث ذرات هيدروجين فقط، وهذا خطأ.</div>'
+  +'<div class="ex"><b>مثال ٣: أكسيد الكالسيوم (اختصار)</b><br>الكالسيوم ٢ والأكسيد ٢. بعد التبديل: '+F('Ca<sub>2</sub>O<sub>2</sub>')+'. العامل المشترك ٢، فنقسم عليه: '+F('CaO')+'</div>',
+ s:'الآن أهم جزء في الدرس: كتابة الصيغة الكيميائية. الفكرة أن المركب الأيوني متعادل. يعني مجموع الشحنات الموجبة فيه يساوي مجموع الشحنات السالبة. وطريقة الكتاب تضمن ذلك بثلاث خطوات. الخطوة الأولى: اكتب رمز الأيون الموجب عن اليسار، ورمز الأيون السالب عن اليمين. الخطوة الثانية: اكتب عدد تأكسد كل واحد أسفله، بلا إشارة. الخطوة الثالثة: بدّل العددين. عدد الأول يصير أسفل الثاني، وعدد الثاني يصير أسفل الأول. وإن كان بينهما عامل مشترك فاختصر. والعدد واحد لا يُكتب. مثال: كلوريد المغنيسيوم. المغنيسيوم عدده اثنان، والكلوريد عدده واحد. نبدّل، فيصير الواحد أسفل المغنيسيوم، والاثنان أسفل الكلور. فالصيغة: إم جي، سي إل اثنان. نتحقق: موجب اثنين من المغنيسيوم، وسالب واحد مرتين من الكلور. المجموع صفر. مثال ثانٍ: هيدروكسيد الألومنيوم. الألومنيوم عدده ثلاثة، والهيدروكسيد عدده واحد. بعد التبديل يصير الثلاثة أسفل الهيدروكسيد. لكن الهيدروكسيد مجموعة ذرات، أو إتش. فحين يتكرر نضعه بين قوسين، ثم نكتب الثلاثة خارج القوس. انتبه لهذا، فنسيان القوسين من أكثر الأخطاء. مثال ثالث للاختصار: أكسيد الكالسيوم. الكالسيوم اثنان، والأكسيد اثنان. بعد التبديل يصير اثنان واثنان. بينهما عامل مشترك هو اثنان، فنقسم عليه. فتصير الصيغة سي إيه أو، بلا أرقام.'},
+{id:'poly',t:'الأيونات العديدة الذرات',
+ h:'<p>بعض الأيونات ليست ذرة واحدة، بل <b>مجموعة ذرات مرتبطة</b> تتصرف كأنها أيون واحد بشحنة واحدة. هذه تُحفظ. ابدأ بالأشهر:</p>'
+  +'<table><tr><th>الاسم</th><th>الصيغة</th><th>الاسم</th><th>الصيغة</th></tr>'
+  +'<tr><td>الأمونيوم</td><td>'+ion('NH4','+')+'</td><td>الهيدروكسيد</td><td>'+ion('OH','−')+'</td></tr>'
+  +'<tr><td>النترات</td><td>'+ion('NO3','−')+'</td><td>النيتريت</td><td>'+ion('NO2','−')+'</td></tr>'
+  +'<tr><td>الكبريتات</td><td>'+ion('SO4','2−')+'</td><td>الكبريتيت</td><td>'+ion('SO3','2−')+'</td></tr>'
+  +'<tr><td>الكربونات</td><td>'+ion('CO3','2−')+'</td><td>البيكربونات</td><td>'+ion('HCO3','−')+'</td></tr>'
+  +'<tr><td>الفوسفات</td><td>'+ion('PO4','3−')+'</td><td>الكلورات</td><td>'+ion('ClO3','−')+'</td></tr>'
+  +'<tr><td>البرمنجنات</td><td>'+ion('MnO4','−')+'</td><td>الكرومات</td><td>'+ion('CrO4','2−')+'</td></tr></table>'
+  +'<h3>ثلاث ملاحظات تسهّل الحفظ</h3><ol class="steps"><li>الأمونيوم هو <b>الوحيد الموجب</b> في الجدول. الباقي كله سالب.</li><li>الاسم المنتهي بـ <b>«ات»</b> فيه أكسجين أكثر من المنتهي بـ <b>«يت»</b> بذرة واحدة: نترات '+F('NO<sub>3</sub>')+' ونيتريت '+F('NO<sub>2</sub>')+'، كبريتات '+F('SO<sub>4</sub>')+' وكبريتيت '+F('SO<sub>3</sub>')+'. والشحنة لا تتغير.</li><li>لا تخلط «يد» بـ«ات»: الكلور<b>يد</b> '+ion('Cl','−')+' ذرة واحدة، والكلور<b>ات</b> '+ion('ClO3','−')+' مجموعة ذرات.</li></ol>',
+ s:'بعض الأيونات ليست ذرة واحدة، بل مجموعة ذرات مرتبطة ببعضها، تتصرف كأنها أيون واحد له شحنة واحدة. نسميها الأيونات العديدة الذرات. وهذه تُحفظ، لا طريقة لاستنتاجها. لكن لا تحفظ الجدول كله دفعة واحدة. ابدأ بالأشهر. الأمونيوم: إن إتش أربعة، وشحنته موجب واحد. الهيدروكسيد: أو إتش، سالب واحد. النترات: إن أو ثلاثة، سالب واحد. الكبريتات: إس أو أربعة، سالب اثنين. الكربونات: سي أو ثلاثة، سالب اثنين. والفوسفات: بي أو أربعة، سالب ثلاثة. وهذه ثلاث ملاحظات تسهّل عليك الحفظ. الأولى: الأمونيوم هو الوحيد الموجب في الجدول، والباقي كله سالب. الثانية: الاسم الذي ينتهي بـ ات فيه أكسجين أكثر من الاسم الذي ينتهي بـ يت، بذرة واحدة. فالنترات فيها ثلاث ذرات أكسجين، والنيتريت فيها اثنتان. والكبريتات فيها أربع، والكبريتيت فيها ثلاث. والشحنة لا تتغير بينهما. الثالثة: لا تخلط بين كلوريد وكلورات. الكلوريد ذرة كلور واحدة. والكلورات كلور معه ثلاث ذرات أكسجين.'},
+{id:'name',t:'تسمية المركبات الأيونية',
+ h:'<p>التسمية بالعربية أربع قواعد:</p>'
+  +'<ol class="steps"><li>نذكر الأيون <b>السالب أولاً</b> ثم الموجب: '+F('NaCl')+' هو كلوريد الصوديوم.</li><li>الأيون السالب المكوّن من ذرة واحدة نشتق اسمه من اسم العنصر ونضيف <b>«يد»</b>: كلور ← كلوريد، أكسجين ← أكسيد، كبريت ← كبريتيد.</li><li>إذا كان للأيون الموجب أكثر من عدد تأكسد نكتب عدده <b>بالأرقام اللاتينية</b> بعد اسمه: '+F('FeO')+' أكسيد الحديد '+F('II')+'، و'+F('Fe<sub>2</sub>O<sub>3</sub>')+' أكسيد الحديد '+F('III')+'.</li><li>الأيون العديد الذرات يُذكر باسمه كما هو: '+F('NaOH')+' هيدروكسيد الصوديوم.</li></ol>'
+  +'<div class="ex"><b>مثال: ما اسم '+F('Cu(NO<sub>3</sub>)<sub>2</sub>')+'؟</b><br>السالب '+ion('NO3','−')+' اسمه نترات. والنحاس له أكثر من عدد تأكسد، فنحسبه: في الصيغة أيونا نترات شحنتهما −٢، إذن شحنة النحاس +٢.<br>الاسم: نترات النحاس '+F('II')+'</div>'
+  +'<div class="ex"><b>مثال: ما اسم '+F('Al<sub>2</sub>O<sub>3</sub>')+'؟</b><br>السالب أكسيد، والموجب ألومنيوم، وله عدد تأكسد واحد فلا نكتب رقماً.<br>الاسم: أكسيد الألومنيوم</div>',
+ s:'تسمية المركبات الأيونية بالعربية لها أربع قواعد. القاعدة الأولى: نذكر الأيون السالب أولاً، ثم الموجب. فنقول كلوريد الصوديوم، ولا نقول الصوديوم كلوريد. القاعدة الثانية: إذا كان الأيون السالب ذرة واحدة، نشتق اسمه من اسم العنصر ونضيف يد في آخره. الكلور يصير كلوريد. الأكسجين يصير أكسيد. الكبريت يصير كبريتيد. القاعدة الثالثة: إذا كان للأيون الموجب أكثر من عدد تأكسد، مثل الحديد والنحاس، نكتب عدد تأكسده بالأرقام اللاتينية بعد اسمه. فنقول أكسيد الحديد اثنين، وأكسيد الحديد ثلاثة. القاعدة الرابعة: الأيون العديد الذرات نذكره باسمه كما هو. مثل هيدروكسيد الصوديوم، ونترات الفضة. وكيف نعرف عدد تأكسد الحديد من الصيغة؟ نحسب الشحنات السالبة، والموجبة يجب أن تساويها. مثال: نترات النحاس، وصيغتها نحاس معه مجموعتا نترات. شحنة كل نترات سالب واحد، فالمجموع سالب اثنين. إذن النحاس موجب اثنين. فالاسم: نترات النحاس اثنين.'},
+{id:'sym',t:'المعادلة الكيميائية ورموزها',
+ h:'<p>المعادلة الكيميائية طريقة مختصرة لوصف التفاعل. <b>المتفاعلات</b> هي المواد الموجودة عند بداية التفاعل، و<b>النواتج</b> هي المواد التي تتكوّن. والسهم يتجه دائماً من المتفاعلات إلى النواتج.</p>'
+  +'<div class="order" style="font-size:15px">2Na(s) + Cl<sub>2</sub>(g) → 2NaCl(s)</div>'
+  +'<p>في هذه المعادلة: المتفاعلان هما الصوديوم والكلور، والناتج كلوريد الصوديوم.</p>'
+  +'<table><tr><th>الرمز</th><th>معناه</th></tr><tr><td>'+F('+')+'</td><td>يفصل بين مادتين متفاعلتين أو ناتجتين</td></tr><tr><td>'+F('→')+'</td><td>يفصل المتفاعلات عن النواتج</td></tr><tr><td>'+F('⇌')+'</td><td>التفاعل يحدث في الاتجاهين</td></tr><tr><td>'+F('(s)')+'</td><td>صلب (solid)</td></tr><tr><td>'+F('(l)')+'</td><td>سائل (liquid)</td></tr><tr><td>'+F('(g)')+'</td><td>غاز (gas)</td></tr><tr><td>'+F('(aq)')+'</td><td>محلول مائي، أي مذاب في الماء</td></tr></table>'
+  +'<p>الحروف التي بين القوسين أوائل كلمات إنجليزية، وهذا يسهّل حفظها.</p>',
+ s:'الفقرة الأخيرة قصيرة. المعادلة الكيميائية طريقة مختصرة لوصف التفاعل. فيها كلمتان مهمتان. المتفاعلات: وهي المواد الموجودة عند بداية التفاعل. والنواتج: وهي المواد التي تتكوّن في أثناء التفاعل. وبينهما سهم، يتجه دائماً من المتفاعلات إلى النواتج. وإذا كان هناك أكثر من مادة في طرف واحد، نفصل بينها بإشارة زائد. وأحياناً نرى سهمين متعاكسين. معناهما أن التفاعل يحدث في الاتجاهين. ثم نكتب بجانب كل مادة رمزاً بين قوسين يبيّن حالتها. إس تعني صلب. إل تعني سائل. جي تعني غاز. وإيه كيو تعني محلول مائي، أي مادة مذابة في الماء. وهذه الحروف أوائل كلمات إنجليزية: سوليد، ليكويد، غاز، وأكويَس. بهذا ينتهي الدرس. حل الآن اختبار الدرس في الأسفل، وما تخطئ فيه ارجع إلى فقرته.'}
+];
+
+/* ---------- الحفظ ---------- */
+var KEY='qudurat-lesson-kimya1',ST={};
+try{ST=JSON.parse(localStorage.getItem(KEY)||'{}')||{};}catch(e){ST={};}
+function keep(){try{localStorage.setItem(KEY,JSON.stringify(ST));}catch(e){}}
+
+/* ---------- الصوت ---------- */
+var synth=window.speechSynthesis||null,speaking=null;
+function voice(){if(!synth)return null;var vs=synth.getVoices()||[];for(var i=0;i<vs.length;i++)if(/^ar/i.test(vs[i].lang))return vs[i];return null;}
+function stopTalk(){if(synth){try{synth.cancel();}catch(e){}}if(speaking){speaking.classList.remove('on');speaking.querySelector('span').textContent='استمع إلى الشرح';speaking=null;}}
+function talk(btn,text){
+  if(!synth||typeof SpeechSynthesisUtterance!=='function'){document.getElementById('ttsnote').textContent='هذا المتصفح لا يدعم القراءة الصوتية. الشرح المكتوب كامل.';return;}
+  var was=speaking===btn;stopTalk();if(was)return;
+  speaking=btn;btn.classList.add('on');btn.querySelector('span').textContent='أوقف';
+  var parts=text.replace(/([.؟])\s+/g,'$1|').split('|'),v=voice(),left=parts.length;
+  parts.forEach(function(p){
+    var u=new SpeechSynthesisUtterance(p);u.lang=v?v.lang:'ar-SA';if(v)u.voice=v;u.rate=0.92;
+    u.onend=u.onerror=function(){left--;if(left<=0&&speaking===btn)stopTalk();};
+    synth.speak(u);
+  });
+}
+if(synth){try{synth.getVoices();synth.onvoiceschanged=function(){};}catch(e){}}
+window.addEventListener('pagehide',stopTalk);
+
+/* ---------- العرض ---------- */
+var LET=['أ','ب','ج','د'],runs={};
+function quizHTML(id){
+  var r=runs[id];
+  if(!r){var best=ST[id];return '<div class="hd"><b>تمرين</b><span>'+(best!=null?'أفضل نتيجة: '+ar(best)+' من '+ar(id==='final'?10:5):'')+'</span></div><div class="btns"><button class="btn" type="button" data-start="'+id+'">'+(best!=null?'أسئلة جديدة':'ابدأ التمرين')+'</button></div>';}
+  if(r.i>=r.qs.length){
+    var n=r.qs.length,msg=r.c===n?'ممتاز. أتقنت هذه الفقرة.':r.c>=n*0.6?'جيد. أعد التمرين بأسئلة جديدة حتى تصيب فيها كلها.':'اقرأ الشرح مرة أخرى أو استمع إليه، ثم أعد التمرين.';
+    return '<div class="hd"><b>النتيجة</b><span></span></div><p class="score">'+ar(r.c)+' / '+ar(n)+'</p><p style="text-align:center">'+msg+'</p><div class="btns" style="justify-content:center"><button class="btn" type="button" data-start="'+id+'">أسئلة جديدة</button></div>';
+  }
+  var q=r.qs[r.i],done=r.pick!=null;
+  var h='<div class="hd"><b>تمرين</b><span>السؤال '+ar(r.i+1)+' من '+ar(r.qs.length)+'</span></div><p class="q">'+ar2(q.q)+'</p><div class="opts">';
+  q.o.forEach(function(t,i){
+    var cls='opt'+(done&&i===q.a?' right':done&&i===r.pick?' wrong':'');
+    h+='<button class="'+cls+'" type="button" '+(done?'disabled':'data-pick="'+id+'" data-i="'+i+'"')+'><span class="bub">'+LET[i]+'</span><span>'+ar2(t)+'</span></button>';
+  });
+  h+='</div>';
+  if(done)h+='<div class="why" tabindex="-1"><b>'+(r.pick===q.a?'إجابة صحيحة':'الصحيح: '+LET[q.a])+'</b>'+ar2(q.e)+'</div><div class="btns"><button class="btn" type="button" data-next="'+id+'">'+(r.i===r.qs.length-1?'النتيجة':'التالي')+'</button></div>';
+  return h;
+}
+/* الأرقام خارج الصيغ تُعرض هندية؛ ما داخل الصيغ يبقى لاتينياً */
+function ar2(html){return html;}
+function box(id){return document.getElementById(id==='final'?'finalbox':'quiz-'+id);}
+function paint(id){box(id).innerHTML=quizHTML(id);toc();}
+function toc(){
+  document.getElementById('toc').innerHTML=S.map(function(s,i){return '<a href="#s-'+s.id+'"'+(ST[s.id]>=4?' class="done"':'')+'>'+ar(i+1)+'. '+s.t+'</a>';}).join('')+'<a href="#final"'+(ST.final>=8?' class="done"':'')+'>اختبار الدرس</a>';
+}
+document.getElementById('lesson').innerHTML=S.map(function(s,i){
+  return '<section id="s-'+s.id+'"><div class="eyebrow"><span><b>الفقرة '+ar(i+1)+' من '+ar(S.length)+'</b></span><span>شرح، ثم مثال، ثم تمرين</span></div><h2>'+s.t+'</h2>'
+    +'<div class="btns" style="margin:8px 0 10px"><button class="btn listen" type="button" data-talk="'+i+'"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 10v4h4l5 4V6L7 10H3zm13.5 2a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z"/></svg><span>استمع إلى الشرح</span></button></div>'
+    +s.h+'<div class="quiz" id="quiz-'+s.id+'"></div></section>';
+}).join('');
+S.forEach(function(s){paint(s.id);});
+paint('final');
+document.getElementById('main').addEventListener('click',function(ev){
+  var b=ev.target.closest('button');if(!b)return;
+  var d=b.dataset;
+  if(d.talk!=null){talk(b,S[+d.talk].s);return;}
+  if(d.final!=null||d.start){var id=d.start||'final';stopTalk();runs[id]={qs:make(id==='final'?'mix':id,id==='final'?10:5),i:0,c:0,pick:null};paint(id);return;}
+  if(d.pick){var r=runs[d.pick];if(!r||r.pick!=null)return;r.pick=+d.i;if(r.pick===r.qs[r.i].a)r.c++;paint(d.pick);var w=box(d.pick).querySelector('.why');if(w)try{w.scrollIntoView({block:'nearest',behavior:'smooth'});}catch(e){}return;}
+  if(d.next){var r2=runs[d.next];if(!r2)return;r2.i++;r2.pick=null;
+    if(r2.i>=r2.qs.length){if(ST[d.next]==null||r2.c>ST[d.next]){ST[d.next]=r2.c;keep();}}
+    paint(d.next);try{box(d.next).scrollIntoView({block:'nearest'});}catch(e){}}
+});
+window.__lesson={G:G,make:make,S:S,cfg:cfg};
+})();
+</script>
+</body>
+</html>
